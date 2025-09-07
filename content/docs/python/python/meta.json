@@ -1,0 +1,13 @@
+{
+  "pages": [
+    "hello-world",
+    "operators",
+    "data-types",
+    "control-flow",
+    "data-structures",
+    "file-handling",
+    "functions",
+    "oop",
+    "error-handling"
+  ]
+}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: AIcademy
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: A N
+repository-code: "https://github.com/alcademyorg/AIcademy"
+url: " https://aicademyorg.netlify.app/"
+abstract: A friendly community offering free AI education.
+date-released: "2025-08-09"
